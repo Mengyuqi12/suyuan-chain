@@ -1,0 +1,17 @@
+{
+  "name": "trace-chain-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "跨境商品溯源联盟链节点（PoW + P2P + HTTP 接口）",
+  "main": "node.js",
+  "scripts": {
+    "supplier": "node ./node.js --role supplier --p2p 2727 --api 3001",
+    "logistics": "node ./node.js --role logistics --p2p 2728 --api 3002 --peers 127.0.0.1:2727",
+    "customs": "node ./node.js --role customs --p2p 2729 --api 3003 --peers 127.0.0.1:2727,127.0.0.1:2728",
+    "start": "node ./node.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

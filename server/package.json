@@ -1,0 +1,15 @@
+{
+  "name": "trace-business-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "跨境溯源业务后端（角色签名 + 单证存证 + 链节点路由）",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
